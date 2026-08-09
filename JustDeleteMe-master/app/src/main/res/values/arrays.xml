@@ -1,0 +1,12 @@
+<resources>
+	<string-array name="app_theme_entries">
+		<item>@string/pref_entry_follow_system</item>
+		<item>@string/pref_entry_ligth</item>
+		<item>@string/pref_entry_dark</item>
+	</string-array>
+	<string-array name="app_theme_values">
+		<item>follow_system</item>
+		<item>light</item>
+		<item>dark</item>
+	</string-array>
+</resources>
